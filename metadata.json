@@ -1,0 +1,8 @@
+{
+  "name": "Dr. Medico: Physiology Platformer",
+  "description": "A 2D side-scrolling 3D-stylized platformer in Three.js featuring Dr. Medico, live physics Dev Tweaks, and interactive Anatomy & Physiology quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
